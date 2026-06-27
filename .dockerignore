@@ -1,0 +1,36 @@
+# ── Dependencies (installed inside container) ──────────────────
+node_modules
+*/node_modules
+
+# ── Version Control ────────────────────────────────────────────
+.git
+.gitignore
+
+# ── Environment Files ──────────────────────────────────────────
+.env
+.env.*
+
+# ── Documentation ──────────────────────────────────────────────
+*.md
+LICENSE
+
+# ── Docker Files ───────────────────────────────────────────────
+.dockerignore
+docker-compose.yml
+docker-compose*.yml
+
+# ── Build Output ───────────────────────────────────────────────
+dist
+build
+
+# ── IDE / Editor ───────────────────────────────────────────────
+.vscode
+.idea
+
+# ── OS Files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*

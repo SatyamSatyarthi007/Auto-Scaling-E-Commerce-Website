@@ -1,0 +1,48 @@
+# ── Dependencies ───────────────────────────────────────────────
+node_modules/
+*/node_modules/
+
+# ── Environment Variables ──────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+
+# ── Build Output ───────────────────────────────────────────────
+dist/
+build/
+out/
+
+# ── Docker Volumes ─────────────────────────────────────────────
+postgres_data/
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ── OS Files ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE / Editor ───────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ── Coverage & Testing ────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── Misc ───────────────────────────────────────────────────────
+*.tgz
+.eslintcache
